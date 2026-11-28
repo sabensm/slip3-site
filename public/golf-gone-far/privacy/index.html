@@ -56,13 +56,27 @@
     <article class="legal-body" id="content">
     <h1>Privacy Policy</h1>
 
-    <p>This policy explains what the Golf Gone Far app for iPhone and iPad (“Golf Gone Far”) collects, why, and who it goes to. Golf Gone Far is made by Slip3 Studios (“Slip3”, “we”).</p>
+    <p>This policy explains what the Golf Gone Far app for iPhone and iPad (“Golf Gone Far”) collects, why, and who it goes to. Golf Gone Far is made by Slip3 Studios (“Slip3”, “we”). It describes Golf Gone Far 1.1 and later, which added usage analytics and shot sharing.</p>
 
     <h2>What Golf Gone Far doesn't collect</h2>
 
-    <p>Golf Gone Far has no accounts and no sign-up. The app doesn't ask for or collect your name, email address or any other contact details, and it doesn't send usage analytics to Slip3.</p>
+    <p>Golf Gone Far has no accounts and no sign-up. The app doesn't ask for or collect your name, email address or any other contact details.</p>
 
     <h2>Information Collection and Use</h2>
+
+    <h3>Usage analytics (PostHog)</h3>
+
+    <p>To see how the game is played and what to improve, Golf Gone Far sends anonymous gameplay events to PostHog. The app sends them itself over HTTPS; it doesn't include the PostHog SDK.</p>
+
+    <ul>
+    <li>Events: the app opened or went to the background, each shot (its distance, contact, the world it landed in and what it earned), a new world reached, a level up, upgrades bought, ads offered and watched, purchases started or made, challenges and chests, the locker and settings opened, a setting changed, a shot shared and the rating prompt shown.</li>
+    <li>Each event includes the app version, the operating system name and version, the device model, your locale and your progress (level, best distance, shots played).</li>
+    <li>Events are tied to a random ID created when Golf Gone Far is installed. It isn't linked to iCloud, RevenueCat or your Apple ID.</li>
+    <li>A profile for that ID holds shots played, best and record distance, level, golfer and the date Golf Gone Far was first opened.</li>
+    <li>Our PostHog project discards IP addresses.</li>
+    </ul>
+
+    <p>You can turn analytics off at any time in Settings → Usage Data. Turning it off stops sending and deletes any events not yet sent.</p>
 
     <h3>Ads (Google AdMob)</h3>
 
@@ -83,13 +97,17 @@
 
     <p>Your progress, unlocks and purchases (not your settings) are synced through your own iCloud key-value storage so your other devices match. Slip3 can't access it.</p>
 
+    <h3>Sharing your shots</h3>
+
+    <p>The shot card image is made on your device and shared only through the iOS share sheet when you choose to share it. Saving it to Photos needs the “add to photo library” permission. Golf Gone Far adds the image and doesn't read anything from your library.</p>
+
     <h2>Cookies and tracking technologies</h2>
 
     <p>Golf Gone Far doesn't use cookies. The Google Mobile Ads SDK uses device identifiers and similar technologies as described above. The advertising identifier is used only with your permission through App Tracking Transparency, and in the EEA, UK and Switzerland only after the consent form.</p>
 
     <h2>Your Rights</h2>
 
-    <p>You may ask for access to, correction of, or deletion of personal data we hold, and you may withdraw consent where we rely on it. Golf Gone Far doesn't send Slip3 data that identifies you, so most requests are best made to Google, RevenueCat or Apple, who hold the data described above; we will help where we can. You can change ad consent in Settings → Ad Privacy Choices or in iOS tracking settings. To make a request, email support@slip3studios.com.</p>
+    <p>You may ask for access to, correction of, or deletion of personal data we hold, and you may withdraw consent where we rely on it. Because Golf Gone Far doesn't collect your name or contact details, the data we hold isn't linked to who you are, so we may need your help to find it; data held by Google, RevenueCat or Apple is best requested from them, and we will help where we can. You can always stop analytics in Settings → Usage Data, and change ad consent in Settings → Ad Privacy Choices or in iOS tracking settings. To make a request, email support@slip3studios.com.</p>
 
     <h2>Your California privacy rights (CCPA/CPRA)</h2>
 
@@ -100,6 +118,7 @@
     <p>Golf Gone Far's data goes only to the services described above, each under its own privacy policy:</p>
 
     <ul>
+    <li><a href="https://posthog.com/privacy" rel="noopener">PostHog</a> (usage analytics)</li>
     <li><a href="https://policies.google.com/privacy" rel="noopener">Google AdMob</a> (ads)</li>
     <li><a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat</a> (purchases)</li>
     <li><a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a> (payments, iCloud)</li>
@@ -114,7 +133,7 @@
 
     <h2>International Data Transfers</h2>
 
-    <p>Google, RevenueCat and Apple may process data in the United States and other countries outside your own, including outside the European Economic Area. Where the law requires safeguards for these transfers, they rely on mechanisms such as:</p>
+    <p>PostHog, Google, RevenueCat and Apple may process data in the United States and other countries outside your own, including outside the European Economic Area. Where the law requires safeguards for these transfers, they rely on mechanisms such as:</p>
 
     <ul>
     <li>Standard Contractual Clauses (SCCs) approved by the European Commission</li>
@@ -125,15 +144,17 @@
     <h2>Opt-Out Rights</h2>
 
     <ul>
+    <li>Usage analytics: turn off Settings → Usage Data.</li>
     <li>Ad tracking: don't allow tracking in the App Tracking Transparency prompt, or turn it off in iOS Settings → Privacy &amp; Security → Tracking.</li>
     <li>Ad consent (EEA, UK and Switzerland): Settings → Ad Privacy Choices.</li>
     <li>Sale or sharing of your data (California and other US states with privacy laws): Settings → Ad Privacy Choices, which opens Google's US states form.</li>
-    <li>Everything: uninstall Golf Gone Far. This stops all collection, but it doesn't delete data already sent to the services above.</li>
+    <li>Everything: uninstall Golf Gone Far. This stops all collection, but it doesn't delete data already sent to us or to the services above.</li>
     </ul>
 
     <h2>Data Retention Policy</h2>
 
     <ul>
+    <li>Usage analytics: kept only as long as it helps us improve Golf Gone Far, then deleted. It isn't linked to who you are.</li>
     <li>Ads, purchases and iCloud data: kept by Google, RevenueCat and Apple under their own policies.</li>
     <li>Data on your device stays until you delete Golf Gone Far. Data in your iCloud stays until you remove it.</li>
     <li>Data we must keep by law: kept as long as the law requires.</li>
@@ -147,7 +168,7 @@
 
     <h2>Security</h2>
 
-    <p>Golf Gone Far doesn't send data to Slip3's own servers. Ads, purchases and iCloud are handled by Google, RevenueCat and Apple, each with its own security measures.</p>
+    <p>Golf Gone Far sends analytics over HTTPS, and our PostHog project discards IP addresses. Ads, purchases and iCloud are handled by Google, RevenueCat and Apple, each with its own security measures.</p>
 
     <h2>Data Breach Notification</h2>
 
@@ -157,11 +178,11 @@
 
     <p>We may update this policy, for example when Golf Gone Far changes. We will post the updated policy here with a new effective date. Where the law requires it, we will ask for your consent to material changes before they take effect. Previous versions are available on request from support@slip3studios.com.</p>
 
-    <p>This privacy policy is effective as of 2026-11-19.</p>
+    <p>This privacy policy is effective as of 2026-11-28.</p>
 
     <h2>Your Consent</h2>
 
-    <p>Where we rely on consent (ad tracking through App Tracking Transparency, and ad consent in the EEA, UK and Switzerland), you can withdraw it at any time using the controls above. Withdrawing doesn't affect processing that took place before.</p>
+    <p>Where we rely on consent (analytics through Usage Data, ad tracking through App Tracking Transparency, and ad consent in the EEA, UK and Switzerland), you can withdraw it at any time using the controls above. Withdrawing doesn't affect processing that took place before.</p>
 
     <h2>Contact Us</h2>
 
