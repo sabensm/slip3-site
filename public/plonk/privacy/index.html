@@ -71,10 +71,10 @@
     <p>To see how the game is played and what to improve, Plonk sends anonymous gameplay events to PostHog. The app sends them itself over HTTPS; it doesn't include the PostHog SDK.</p>
 
     <ul>
-    <li>Events: the app opened or went to the background, a game started or ended (with its score and set), a result shared, which screens and sets were viewed, a setting changed, and the purchase screen opened or a purchase made.</li>
-    <li>Each event includes the app version, the operating system name and version, the device model and your locale.</li>
+    <li>Events: the app opened or went to the background, a game started or ended (with its score and set), what you did after a game, top pieces and power-ups, a result shared, which screens and sets were viewed, a setting changed, a try of a locked set requested or already used, ads shown, watched or unavailable, your answer to Apple's tracking prompt, the purchase screen or an offer opened or closed, and purchases started, made, failed or restored.</li>
+    <li>Each event includes the app version, the operating system name and version, the device model, your locale and your number of games played. Some also note what you own (Remove Ads or Plonk Pro) or whether you're signed in to Game Center.</li>
     <li>Events are tied to a random ID created when Plonk is installed. It isn't linked to Game Center, iCloud or your Apple ID.</li>
-    <li>A profile for that ID holds games played, streak, best score, favourite set and the date Plonk was first opened.</li>
+    <li>A profile for that ID holds games played, streak, best score, favourite set, app version and the date Plonk was first opened.</li>
     <li>Our PostHog project discards IP addresses.</li>
     </ul>
 
@@ -93,7 +93,7 @@
 
     <h3>Purchases (RevenueCat and Apple)</h3>
 
-    <p>In-app purchases are paid through Apple. Plonk uses RevenueCat to check what you've bought. RevenueCat receives an anonymous app user ID, purchase and receipt information, and device and app information. It also receives the analytics install ID, but only while Usage data is on. Slip3 never sees your payment details.</p>
+    <p>In-app purchases are paid through Apple. Plonk uses RevenueCat to check what you've bought. RevenueCat receives an anonymous app user ID, purchase and receipt information, and device and app information. If Usage data is on when Plonk starts, RevenueCat also receives the analytics install ID; turning Usage data off later doesn't remove an ID it already has. Slip3 never sees your payment details.</p>
 
     <h3>Game Center (Apple)</h3>
 
@@ -113,7 +113,7 @@
 
     <h2>Your Rights</h2>
 
-    <p>You may ask for access to, correction of, or deletion of personal data we hold, and you may withdraw consent where we rely on it. Because Plonk doesn't collect your name or contact details, the data we hold isn't linked to who you are, so we may need your help to find it. You can always stop analytics in Settings → Usage data, and change ad consent in Settings → Ad privacy choices or in iOS tracking settings. To make a request, email support@slip3studios.com.</p>
+    <p>You may ask for access to, correction of, or deletion of personal data we hold, and you may withdraw consent where we rely on it. Because Plonk doesn't collect your name or contact details, the data we hold isn't linked to who you are, so we may need your help to find it; data held by Google, RevenueCat or Apple is best requested from them, and we will help where we can. You can always stop analytics in Settings → Usage data, and change ad consent in Settings → Ad privacy choices or in iOS tracking settings. To make a request, email support@slip3studios.com.</p>
 
     <h2>Your California privacy rights (CCPA/CPRA)</h2>
 
@@ -185,7 +185,7 @@
 
     <p>We may update this policy, for example when Plonk changes. We will post the updated policy here with a new effective date. Where the law requires it, we will ask for your consent to material changes before they take effect. Previous versions are available on request from support@slip3studios.com.</p>
 
-    <p>This privacy policy is effective as of 2026-11-19.</p>
+    <p>This privacy policy is effective as of 2026-11-29.</p>
 
     <h2>Your Consent</h2>
 

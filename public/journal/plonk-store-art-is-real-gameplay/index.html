@@ -11,13 +11,13 @@
 <meta property="og:site_name" content="Slip3 Studios">
 <meta property="og:title" content="Every frame is the real game">
 <meta property="og:description" content="How Plonk’s App Store screenshots and preview video were made from the shipping game, with nothing painted in.">
-<meta property="og:image" content="https://slip3studios.com/og/plonk-v2.png">
+<meta property="og:image" content="https://slip3studios.com/og/plonk-v3.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Plonk app icon">
 <meta property="article:published_time" content="2026-11-13">
 <meta property="article:section" content="Plonk">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Every frame is the real game","datePublished":"2026-11-13","url":"https://slip3studios.com/journal/plonk-store-art-is-real-gameplay/","image":"https://slip3studios.com/img/plonk-01-critters-drop-1080.webp","author":{"@type":"Person","name":"Mike Sabens","url":"https://slip3studios.com/about/"},"publisher":{"@type":"Organization","name":"Slip3 Studios","url":"https://slip3studios.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Every frame is the real game","datePublished":"2026-11-13","url":"https://slip3studios.com/journal/plonk-store-art-is-real-gameplay/","image":"https://slip3studios.com/img/plonk-02-critters-chain-1080.webp","author":{"@type":"Person","name":"Mike Sabens","url":"https://slip3studios.com/about/"},"publisher":{"@type":"Organization","name":"Slip3 Studios","url":"https://slip3studios.com/"}}</script>
 <!-- partial:head -->
 <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1c2430" media="(prefers-color-scheme: dark)">
@@ -60,18 +60,18 @@
 
       <h2>A store studio inside the game</h2>
       <p>Plonk is built in Godot, so the store art is built in Godot too. A small “store studio” loads the real game scene inside a viewport sized to each device: 1206×2622 for the 6.3-inch iPhone, 1320×2868 for the 6.9-inch, and 2064×2752 for the 13-inch iPad, each with that device’s own safe-area insets. The iPad frames use the game’s real iPad layout.</p>
-      <p>Around that live screen, the studio draws the frame: a sherbet-colored backdrop, the set’s name on the same tag pill the game uses, and a headline set in SF Pro Rounded Heavy, the game’s own HUD face. One word in each headline becomes a clay sticker. The lines are written the way the game sounds: “Drop a piece… <em>plonk!</em>”</p>
+      <p>Around that live screen, the studio draws the frame: a sherbet-colored backdrop, the set’s name on the same tag pill the game uses, and a headline set in SF Pro Rounded Heavy, the game’s own HUD face. One word in each headline becomes a clay sticker. The lines are written the way the game sounds: “Every merge <em>sings!</em>”</p>
       <figure class="pair">
-        <img src="/img/plonk-01-critters-drop-540.webp" width="540" height="1174" alt="Critters frame: Drop a piece… plonk!" loading="lazy">
-        <img src="/img/plonk-03-league-grow-540.webp" width="540" height="1174" alt="League frame: …and watch it grow! Two footballs become a bowling ball." loading="lazy">
+        <img src="/img/plonk-02-critters-chain-540.webp" width="540" height="1174" alt="Critters frame: Every merge sings!" loading="lazy">
+        <img src="/img/plonk-06-league-combo-540.webp" width="540" height="1174" alt="League frame: Pop, pop, combo!" loading="lazy">
       </figure>
 
       <h2>A scripted player, held to the rules</h2>
-      <p>The preview video needed real merges and real combos. So a scripted player drags the aim and drops pieces onto their twins. It gets no help: every piece it drops is one the game actually dealt, the Next preview always shows the true next piece, and nothing is spawned into view.</p>
-      <p>Finding a good take meant searching random seeds until one hit the take’s goal, like a chain that ends in a watermelon, then recording that seed. The same seed reproduces the same take, frame for frame.</p>
+      <p>The preview video needed real merges and real combos. So a scripted player drags the aim and drops pieces onto their twins. It gets no help: every piece it drops is one the game actually dealt, the Next preview always shows the true next piece, and nothing is spawned into view. The one exception is the power-up segment, where the rare Bomb and Wild are placed in the player’s hand so they can be shown.</p>
+      <p>Finding a good take meant searching random seeds until one hit the take’s goal, like a chain that ends in a whale, then recording that seed. The same seed reproduces the same take, frame for frame.</p>
 
       <h2>Even the pieces around the frames are real</h2>
-      <p>The pieces tumbling across the seams between screenshots are drawn by the game’s own piece renderer, using the same art the player sees. The first three frames form one wide panorama, lemon to berry to sky, so the strip in App Store search results reads as a single picture.</p>
+      <p>The pieces tumbling across the seams between screenshots are drawn by the game’s own piece renderer, using the same art the player sees. The first three frames form one wide panorama, berry to lemon to sky, so the strip in App Store search results reads as a single picture.</p>
 
       <h2>After launch</h2>
       <p>When the game changes, the store art is re-rendered from the new build rather than repainted by hand. The same tooling produced the screenshots on <a href="/plonk/">Plonk’s page</a> and the social cuts for launch.</p>

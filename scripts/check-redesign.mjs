@@ -80,7 +80,7 @@ for (const file of htmlFiles) {
     if (!canonical || !canonical[1].startsWith('https://slip3studios.com')) fail(`canonical ${rel(file)}`);
     if (!ogUrl || ogUrl[1] !== canonical[1]) fail(`og:url ${rel(file)}`);
     const image = html.match(/<meta property="og:image" content="([^"]+)"/);
-    if (!image || !/^https:\/\/slip3studios\.com\/og\/[a-z0-9-]+-v2\.png$/.test(image[1])) fail(`og:image ${rel(file)}`);
+    if (!image || !/^https:\/\/slip3studios\.com\/og\/[a-z0-9-]+-v\d+\.png$/.test(image[1])) fail(`og:image ${rel(file)}`);
     if (!/<meta property="og:image:width" content="1200">/.test(html) || !/<meta property="og:image:height" content="630">/.test(html)) fail(`og size ${rel(file)}`);
   }
   for (const m of html.matchAll(/<(section|ul)\b[^>]*class="[^"]*\b(?:follow|social)\b[^"]*"[^>]*>/g)) {
@@ -116,7 +116,7 @@ for (const route of ['plonk', 'formation-lab', 'starting-5', 'the-fold', 'golf-g
 }
 const plonk = read(path.join(PUB, 'plonk', 'index.html'));
 if (/<video\b/i.test(plonk) || /\ssrc="[^"]*\.mp4/.test(plonk)) fail('Plonk references the trailer mp4 before the click control');
-if (!plonk.includes('data-src="/media/plonk-preview-444.mp4"')) fail('Plonk trailer control is missing data-src');
+if (!plonk.includes('data-src="/media/plonk-preview-v2-444.mp4"')) fail('Plonk trailer control is missing data-src');
 if (/<(?:iframe|embed|object)\b[^>]*(?:youtube\.com|youtu\.be|ytimg\.com|vimeo\.com)/i.test(plonk)) fail('third-party video on Plonk');
 if (/(?:src|poster)="[^"]*(?:youtube\.com|youtu\.be|ytimg\.com|vimeo\.com)/i.test(plonk)) fail('third-party video on Plonk');
 
@@ -164,7 +164,7 @@ function videosUnder(root) {
 
 const trailerBtn = element('button');
 trailerBtn.setAttribute('class', 'trailer-lite');
-trailerBtn.setAttribute('data-src', '/media/plonk-preview-444.mp4');
+trailerBtn.setAttribute('data-src', '/media/plonk-preview-v2-444.mp4');
 trailerBtn.setAttribute('data-poster', '/media/plonk-preview-poster-444.webp');
 const doc = element('document');
 doc.appendChild(trailerBtn);
@@ -209,7 +209,7 @@ if (typeof click !== 'function') fail('trailer button has no click handler');
 click({ currentTarget: trailerBtn });
 const videos = videosUnder(doc);
 if (videos.length !== 1) fail(`expected one trailer video after click, found ${videos.length}`);
-else if (videos[0].getAttribute('src') !== '/media/plonk-preview-444.mp4') fail(`trailer src is ${videos[0].getAttribute('src')}`);
+else if (videos[0].getAttribute('src') !== '/media/plonk-preview-v2-444.mp4') fail(`trailer src is ${videos[0].getAttribute('src')}`);
 
 if (errors.length) {
   console.error(errors.join('\n'));
