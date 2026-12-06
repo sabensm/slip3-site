@@ -209,6 +209,7 @@ h3{font-size:var(--fs-h3);letter-spacing:-.01em;margin:0 0 var(--s-3)}
 .p-s5,.g-s5{--tile-accent:var(--sea-glass-600)}
 .p-fold,.g-fold{--tile-accent:var(--sea-glass-700)}
 .p-golf,.g-golf{--tile-accent:var(--sea-glass)}
+.p-sm,.g-sm{--tile-accent:var(--amber)}
 
 .studio{padding:var(--s-9) 0}
 .studio .inner,.band-pad{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
