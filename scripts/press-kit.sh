@@ -11,10 +11,9 @@ cp public/icon-512.png $K/logos/slip3-mark-512.png
 sips -s format png raw/fl-icon.jpg --out $K/app-icons/formation-lab.png >/dev/null
 sips -s format png raw/s5-icon.jpg --out $K/app-icons/starting-5.png >/dev/null
 sips -s format png raw/fold-icon.jpg --out $K/app-icons/the-fold.png >/dev/null
-cp raw/plonk-icon.png $K/app-icons/plonk.png
 sips -s format png raw/gg-icon.jpg --out $K/app-icons/golf-gone-far.png >/dev/null
 sips -s format png raw/sm-icon.jpg --out $K/app-icons/sorry-mayor.png >/dev/null
-for f in raw/fl-store-0{1,2,3}-*.jpg raw/s5-store-0{1,3,6}-*.jpg raw/plonk-0{1,2,8}-*.jpg raw/sm-0{1,4,6}-*.jpg; do
+for f in raw/fl-store-0{1,2,3}-*.jpg raw/s5-store-0{1,3,6}-*.jpg raw/sm-0{1,4,6}-*.jpg; do
   sips -s format jpeg -s formatOptions 85 -Z 2348 $f --out $K/screenshots/$(basename $f) >/dev/null
 done
 cp raw/gg-0{1,3,4}-*.jpg $K/screenshots/   # 720 wide game renders; not upscaled

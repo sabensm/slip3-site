@@ -15,10 +15,8 @@ const force = process.argv.includes('--force');
 
 // [source glob prefix in raw/, widths, quality]
 const JOBS = [
-  ['plonk-0', [540, 1080], 82],   // Plonk store frames (App Store art, iPhone 6.3")
   ['fl-store-', [540, 1080], 82], // Formation Lab store frames (store-v2)
   ['s5-store-', [540, 1080], 82], // Starting 5 store frames (store-v2, leather)
-  ['plonk-icon', [256], 88],
   ['gg-0', [540, 720], 84],       // Golf Gone Far frames, rendered from the game (tools/shots.tscn, 720 wide)
   ['gg-icon', [256], 88],
   ['sm-0', [540, 1080], 82],      // Sorry, Mayor store frames (store-v1, iPhone 6.3")

@@ -205,7 +205,6 @@ h3{font-size:var(--fs-h3);letter-spacing:-.01em;margin:0 0 var(--s-3)}
 .game .go{margin-left:auto;font:var(--fw-strong) .9rem/1 var(--font-ui);white-space:nowrap;color:var(--ink)}
 .game::after{content:"";position:absolute;right:var(--s-6);top:0;width:56px;height:4px;border-radius:0 0 4px 4px;background:var(--tile-accent,var(--accent));z-index:1}
 .p-fl,.g-fl{--tile-accent:var(--sea-glass)}
-.p-plonk,.g-plonk{--tile-accent:var(--amber)}
 .p-s5,.g-s5{--tile-accent:var(--sea-glass-600)}
 .p-fold,.g-fold{--tile-accent:var(--sea-glass-700)}
 .p-golf,.g-golf{--tile-accent:var(--sea-glass)}
