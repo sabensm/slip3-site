@@ -4,6 +4,9 @@
   "redirects": [
     { "source": "/(.*)", "has": [{ "type": "host", "value": "slip3-site.vercel.app" }], "destination": "https://slip3studios.com/$1", "permanent": true}
   ],
+  "rewrites": [
+    { "source": "/golf-gone-far/daily/count/", "destination": "https://us.i.posthog.com/i/v0/e/" }
+  ],
   "headers": [
     {"source": "/img/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
     {"source": "/fonts/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
