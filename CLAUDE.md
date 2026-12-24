@@ -24,6 +24,7 @@ Vercel-only behavior in `public/vercel.json` (cleanUrls, trailing slashes, the p
 - **New page:** copy an existing one (e.g. `public/press/index.html`), keep the markers empty, give it an absolute `canonical`/`og:url`/`og:image` on `https://slip3studios.com`, then run the build. The sitemap picks it up from its canonical (pages with `noindex` are skipped).
 - **Journal posts** live in `public/journal/<slug>/index.html`. The build reads `og:title`, `description`, `article:published_time` and `article:section` from each post to generate the list between `<!-- generated:journal-list -->` markers (on `/` and `/journal/`) and `public/journal/feed.xml`.
 - **`/about/`** covers the studio and its founder (there is no separate personal page). **`/contact/`** is the single contact page for every Slip3 game: support, privacy requests and press, all at support@slip3studios.com. Each game keeps its own privacy and terms pages (e.g. `/sorry-mayor/privacy/`). Golf Gone Far’s game and App Store Connect link to `/golf-gone-far/privacy/`; Formation Lab and The Starting 5 have their own sites and support pages, linked from `/contact/`. `public/404.html` is Vercel's not-found page.
+- **`/golf-gone-far/daily/`** (Golf Gone Far Daily, the browser hole of the day) is generated in the golf-gone-far repo (`web/daily`, see its README) and copied here whole. Don't edit it here: rebuild it there with `LIVE=1` and copy `build/web-daily/site/` over it. Hole 1 is December 24, 2026.
 
 ## Design system (studio.css)
 
