@@ -119,9 +119,14 @@ button,a.btn{font:inherit;border:0;cursor:pointer;text-decoration:none;text-alig
 .desk .scan{display:flex}
 .fine{font-size:12px;color:var(--soft);text-align:center;margin-top:12px!important;font-weight:800}
 .fine a{color:inherit}
+.exit{position:absolute;z-index:1;top:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#edf2f8;color:var(--navy)}
+.exit svg{width:20px;height:20px}
+.exit:hover{background:#dde6f1}
+#done>.brand,#done>.day{padding-right:44px}
 @media (min-width:760px){.sheet{left:auto;right:max(32px,calc(50vw - 520px));bottom:50%;transform:translateY(50%);width:400px}#after{bottom:32px;transform:none}
 #done{left:50%;right:auto;transform:translate(-50%,50%);width:min(800px,calc(100vw - 48px));display:grid;grid-template-columns:1fr 1.15fr;column-gap:24px;align-content:start}
-#done>*{grid-column:1}#done>.more{grid-column:2;grid-row:1/20;margin-top:0;align-self:start}}
+#done>*{grid-column:1}#done>.more{grid-column:2;grid-row:1/20;margin-top:0;align-self:start}
+#done>.exit{grid-column:auto;top:7px;right:7px;background:#fff;box-shadow:0 2px 10px rgba(8,22,44,.35)}#done>.exit:hover{background:#edf2f8}}
 @media (max-height:700px) and (max-width:759px){.facts{display:none}.more>img{aspect-ratio:880/240;object-fit:cover;object-position:50% 35%}.badge{width:236px}}
 @media (max-height:620px){.dist{font-size:42px}.goal{margin-top:8px;padding:9px 14px}.sheet .how{margin:8px 0 10px}}
 @media (prefers-reduced-motion:reduce){#word.pop,#call.pop{animation-name:fade}@keyframes fade{0%,100%{opacity:0}10%,80%{opacity:1}}}
@@ -167,6 +172,7 @@ button,a.btn{font:inherit;border:0;cursor:pointer;text-decoration:none;text-alig
 </section>
 
 <section id="done" class="sheet" hidden>
+  <a class="exit" id="exit" href="https://slip3studios.com/golf-gone-far/" aria-label="Leave today's hole and go to the Golf Gone Far page" title="Golf Gone Far page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
   <p class="brand">Golf Gone Far <em>Daily</em></p>
   <p class="day" id="d-day"></p>
   <p class="dist" id="d-dist"></p>
