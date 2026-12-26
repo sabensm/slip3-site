@@ -107,7 +107,7 @@ for (const name of visibleBands) {
   prevNavy = navy;
 }
 
-for (const route of ['formation-lab', 'starting-5', 'the-fold', 'golf-gone-far', 'sorry-mayor']) {
+for (const route of ['formation-lab', 'starting-5', 'the-fold', 'golf-gone-far', 'sorry-mayor', 'chomp-chase']) {
   const html = read(path.join(PUB, route, 'index.html'));
   const heroAt = html.indexOf('case-hero');
   const heroEnd = html.indexOf('</section>', heroAt);

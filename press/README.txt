@@ -6,13 +6,14 @@ Slip3 Studios is an independent studio that designs, builds and ships apps for
 iPhone, iPad and the web. Founded by Mike Sabens, the studio makes Formation Lab,
 a play designer for flag football coaches; The Starting 5, a daily NBA
 trivia game; The Fold, a private recipe vault for families; Golf Gone Far, a
-one-tap distance golf game for iPhone and iPad; and Sorry, Mayor, a snowball
-smash-'em-up coming to iPhone and iPad.
+one-tap distance golf game for iPhone and iPad; Sorry, Mayor, a snowball
+smash-'em-up coming to iPhone and iPad; and Chomp Chase, a one-thumb
+shark-dodging swim coming to iPhone.
 
 CONTENTS
 logos/        Slip3 wordmark on light and dark, and the "3" mark (SVG and PNG)
 app-icons/    Formation Lab, The Starting 5, The Fold, Golf Gone Far,
-              Sorry, Mayor
+              Sorry, Mayor, Chomp Chase
 screenshots/  App Store frames for each app
 founder/      Mike Sabens, founder
 
