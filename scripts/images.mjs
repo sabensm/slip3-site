@@ -21,6 +21,8 @@ const JOBS = [
   ['gg-icon', [256], 88],
   ['sm-0', [540, 1080], 82],      // Sorry, Mayor store frames (store-v1, iPhone 6.3")
   ['sm-icon', [256], 88],
+  ['cc-0', [540, 720], 84],       // Chomp Chase frames, rendered from the game (fin-panic tools/shots/shots.tscn, 720 wide)
+  ['cc-icon', [256], 88],
 ];
 
 const raws = fs.readdirSync(path.join(ROOT, 'raw')).filter((f) => /\.(png|jpe?g)$/i.test(f));
