@@ -8,7 +8,7 @@ a play designer for flag football coaches; The Starting 5, a daily NBA
 trivia game; The Fold, a private recipe vault for families; Golf Gone Far, a
 one-tap distance golf game for iPhone and iPad; Sorry, Mayor, a snowball
 smash-'em-up coming to iPhone and iPad; and Chomp Chase, a one-thumb
-shark-dodging swim coming to iPhone.
+shark-dodging swim coming to iPhone and iPad.
 
 CONTENTS
 logos/        Slip3 wordmark on light and dark, and the "3" mark (SVG and PNG)
