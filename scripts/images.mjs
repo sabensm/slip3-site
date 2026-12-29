@@ -23,6 +23,8 @@ const JOBS = [
   ['sm-icon', [256], 88],
   ['cc-0', [540, 720], 84],       // Chomp Chase frames, rendered from the game (fin-panic tools/shots/shots.tscn, 720 wide)
   ['cc-icon', [256], 88],
+  ['fb-0', [720, 1280], 84],      // Fort Bash frames, landscape, rendered from the game (rock-launch tools/shots/shots.tscn, 1920x1080)
+  ['fb-icon', [256], 88],
 ];
 
 const raws = fs.readdirSync(path.join(ROOT, 'raw')).filter((f) => /\.(png|jpe?g)$/i.test(f));

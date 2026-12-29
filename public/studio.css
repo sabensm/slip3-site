@@ -210,6 +210,11 @@ h3{font-size:var(--fs-h3);letter-spacing:-.01em;margin:0 0 var(--s-3)}
 .p-golf,.g-golf{--tile-accent:var(--sea-glass)}
 .p-sm,.g-sm{--tile-accent:var(--amber)}
 .p-cc,.g-cc{--tile-accent:var(--sea-glass-600)}
+.p-fb,.g-fb{--tile-accent:var(--amber)}
+/* Fort Bash is a landscape game, so its shots are wider than the other apps' */
+.g-fb .art img{height:auto;width:min(100%,500px)}
+.p-fb .case-media img{width:min(100%,560px)}
+.p-fb .gallery{grid-auto-columns:clamp(260px,44vw,520px)}
 
 .studio{padding:var(--s-9) 0}
 .studio .inner,.band-pad{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
